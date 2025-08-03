@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office Time Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-clock"></i> Office Time Calculator</h1>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2>Input Attendance Data</h2>
+                <div class="input-group">
+                    <textarea id="attendanceData" placeholder="Paste your attendance data here..."></textarea>
+                </div>
+                <div class="button-group">
+                    <button id="calculateBtn" class="btn btn-primary">
+                        <i class="fas fa-calculator"></i> Calculate
+                    </button>
+                    <button id="clearBtn" class="btn btn-danger">
+                        <i class="fas fa-trash"></i> Clear
+                    </button>
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <h2>Results</h2>
+                
+                <div class="summary-cards">
+                    <div class="card total-hours">
+                        <div class="card-icon">
+                            <i class="fas fa-business-time"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Total Office Hours</h3>
+                            <div class="time-display" id="totalHours">--:--</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card productive-hours">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Productive Hours</h3>
+                            <div class="time-display" id="productiveHours">--:--</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card break-time">
+                        <div class="card-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Total Break Time</h3>
+                            <div class="time-display" id="breakTime">--:--</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card out-time">
+                        <div class="card-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Out Time After 8.5 Hours</h3>
+                            <div class="time-display" id="outTimeAfter8_5">--:--</div>
+                        </div>
+                    </div>
+                    
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
